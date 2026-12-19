@@ -1,0 +1,6 @@
+[Flatpak Repo]
+Title=PvZ2 Reflourished (Linux x64)
+Url=https://martopad.github.io/flatpak-remote/
+Description=PvZ2: Reflourished running natively on Linux x64. Self-hosted OSTree remote for the fork's flatpak; the release carries no game data (the APK comes from the player, the 1.3 GB OBB downloads on first launch).
+Homepage=https://github.com/martopad/Reflourished-Darwin
+GPGKey="-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nmDMEaybZ6xYJKwYBBAHaRw8BAQdAA8IUeHWOPASGD6V/P84qzZPQ86gRl1oY/Nvi\nvcSyqga0RVJlZmxvdXJpc2hlZCBMaW51eCBGbGF0cGFrIFJlbW90ZSA8ZmxhdHBh\nay1yZW1vdGVAbWFydG9wYWQuZ2l0aHViLmlvPoiuBBMWCgBXFiEEAfQImOl6zhvN\nx5SJumHlhAQgdecFAmsm2esbFIAAAAAABAAObWFudTIsMi41KzEuMTIsMiwyAhsD\nBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJELph5YQEIHXnuyMA+P56L+14\nS4bCuG/O3VHc9YhGHGhdbXPfFePKlRwjExgBAKb1V7tdKf4Ctnjr81rTcLBZsxvo\n4SWXkBNA7F6irvwK\n=lYXj\n-----END PGP PUBLIC KEY BLOCK-----"
